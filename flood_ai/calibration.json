@@ -1,0 +1,6 @@
+{
+  "rtsp_url": "rtsp://FloodMonitoring:FloodCam2026!@192.168.0.103:554/stream1",
+  "baseline_pixel_y": 845,
+  "baseline_meters": 3.1,
+  "px_per_meter": 200.9091
+}
